@@ -7,14 +7,14 @@
     <description>RouterQuota changelog</description>
     <language>en</language>
     <item>
-      <title>RouterQuota 0.1.0</title>
-      <pubDate>Tue, 14 Jul 2026 03:50:56 +0000</pubDate>
-      <sparkle:version>1</sparkle:version>
-      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <title>RouterQuota 0.1.1</title>
+      <pubDate>Tue, 14 Jul 2026 07:05:01 +0000</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
       <enclosure
-        url="https://github.com/thanhptdev/RouterQuota-dist/releases/download/v0.1.0/RouterQuota.zip"
-        sparkle:edSignature="Q5mpVz9HdHiBPa2lMi62ZQgUx9siJScYZxS2bakL1OjrF+55/ZEpZ+gP9gIMMoKrixZqQuWUwSj4jBtOQc1fBg=="
-        length="3257953"
+        url="https://github.com/thanhptdev/RouterQuota-dist/releases/download/v0.1.1/RouterQuota.zip"
+        sparkle:edSignature="XUefeKwqPgheuutKfwowaGh0ICGif4mGfjuUJra7Z5200BdkXFhn6fGDFaTnZ4YYnW3nl6b/rX78rGF4dn0nCg=="
+        length="3256344"
         type="application/octet-stream"
       />
     </item>
